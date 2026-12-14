@@ -4,7 +4,7 @@
 
 This repo is public. Nothing about J's money, people, clients, health or plans
 goes in any file here, including this one. The map of where it stands lives in his private vault: `personal/context/obsidian/🌱
-Brain Dump/The channel - where it stands (8 Oct 2026).md`; the first night's plan
+Brain Dump/The channel - where it stands.md`; the first night's plan
 beside it is history. The writing rebuild (its plan, with the NotebookLM and
 content-creation findings whole, is `The channel - the writing rebuild (8 Oct
 2026).md` beside it) went live on 9 Oct 2026: read that note whole before touching
@@ -335,7 +335,7 @@ in, never waiting on the door, the weather, the state files or Google's fonts, a
 canvas shows a still of the room for the hour (`art/still-*.png`, from `room/tools/stills.mjs`).
 Icons are Lucide SVGs pasted inline. The worlds she was chosen from are the record in
 march-brain's `notes/room-scene-options/`, and the approved build is kept in
-`notes/room-base-2026-10-20/live/`.
+`notes/room-base/live/`.
 
 ### After the MVP: the doors to open later
 

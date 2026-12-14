@@ -3,7 +3,7 @@
    build step. The design kit for everything drawn here is STYLE.md beside this file: read it before adding a thing.
 
    The look is the approved moon-wall scene, J's final design (21 Oct 2026; its build is kept in march-brain's
-   notes/room-base-2026-10-20/live/): its parts are UNLIT pictures in art/ placed by room.json, which IS the room. This page is the engine that makes them alive, and it copies the
+   notes/room-base/live/): its parts are UNLIT pictures in art/ placed by room.json, which IS the room. This page is the engine that makes them alive, and it copies the
    method of creature-lab/3-abyss.html, which J named the best example of a pixel scene that feels alive:
    - every frame, light is gathered in LINEAR units (display = sqrt(linear)) from the room's light sources with
      distance falloff: an ambient, one big main light (the sun through the leaves by day, low and warm at golden

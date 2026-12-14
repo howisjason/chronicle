@@ -158,7 +158,7 @@ March's own things do not go in `room.json`. They go through the room command, s
    `why` is one public line in her words. `--card` makes a tap on it open that card.
 5. **A failed thing never replaces yesterday's room.** If any check fails, the picture waits in the drawer and nothing is added. The engine also leaves out any picture bigger than its slot, or one that will not load, and draws the rest of the room as before.
 
-The build folder (the engine's source build, its tools and the painting's source) is kept in march-brain at `notes/room-base-2026-10-20/live/`.
+The build folder (the engine's source build, its tools and the painting's source) is kept in march-brain at `notes/room-base/live/`.
 
 ## 9. What is out
 
